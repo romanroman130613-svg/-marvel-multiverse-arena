@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090d17">
+  <meta name="description" content="MARVEL: MULTIVERSE ARENA — браузерный игровой прототип">
+  <title>MARVEL: MULTIVERSE ARENA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">M<span>:</span>M</div>
+      <div class="brand-copy"><strong>MULTIVERSE ARENA</strong><small>TACTICAL COMBAT SIMULATOR</small></div>
+      <div class="version">WEB BUILD 0.8.0</div>
+    </header>
+    <main>
+      <section class="hero panel">
+        <div class="eyebrow">MULTIVERSE // COMBAT NETWORK</div>
+        <h1>АРЕНА<br><em>МУЛЬТИВСЕЛЕННОЙ</em></h1>
+        <p>Соберите команду. Подготовьтесь к столкновению. Наблюдайте за автоматическим боем.</p>
+        <div class="hero-stats"><div><b id="wins">0</b><span>ПОБЕДЫ</span></div><div><b id="battles">0</b><span>БОИ</span></div><div><b id="attempts">30</b><span>ПОПЫТКИ ГАЧИ</span></div></div>
+      </section>
+      <nav class="tabs" aria-label="Разделы игры">
+        <button class="tab active" data-tab="arena">АРЕНА</button><button class="tab" data-tab="roster">КОМАНДА</button><button class="tab" data-tab="inventory">ИНВЕНТАРЬ</button>
+      </nav>
+      <section id="arena" class="view active">
+        <div class="section-heading"><div><div class="eyebrow">LIVE SIMULATION</div><h2>БОЕВАЯ ЗОНА</h2></div><span class="status"><i></i> СИСТЕМА ГОТОВА</span></div>
+        <div class="arena panel" id="arenaStage">
+          <div class="arena-label">SECTOR 07 <span>•</span> NEUTRAL GROUND</div>
+          <div class="combatants">
+            <div class="side" id="playerSide"><div class="side-title">ВАША КОМАНДА</div><div class="fighters"></div></div>
+            <div class="versus">VS</div>
+            <div class="side enemy" id="enemySide"><div class="side-title">ПРОТИВНИК</div><div class="fighters"></div></div>
+          </div>
+          <div class="arena-message" id="arenaMessage">Ожидание начала сражения</div>
+          <div class="arena-controls"><button class="primary" id="startBattle">НАЧАТЬ БОЙ</button><button class="secondary" id="resetBattle">СБРОСИТЬ</button></div>
+        </div>
+        <div class="log panel"><div class="log-title">ЖУРНАЛ СРАЖЕНИЯ</div><div id="battleLog">Система ожидает команду. Демонстрационные бойцы не входят в вашу коллекцию.</div></div>
+      </section>
+      <section id="roster" class="view"><div class="section-heading"><div><div class="eyebrow">ROSTER DATABASE</div><h2>КОМАНДА</h2></div></div><div class="notice panel">Библиотека персонажей будет подключена на следующем этапе. Сейчас здесь отображается тестовая конфигурация арены.</div></section>
+      <section id="inventory" class="view"><div class="section-heading"><div><div class="eyebrow">ITEM STORAGE</div><h2>ИНВЕНТАРЬ</h2></div></div><div class="notice panel">Предметы, экипировка и материалы появятся после подключения игровых баз данных. Утверждённые правила и состав категорий будут сохранены.</div></section>
+    </main>
+    <footer>MARVEL: MULTIVERSE ARENA <span>•</span> НЕФИНАЛЬНЫЙ ПРОТОТИП</footer>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
